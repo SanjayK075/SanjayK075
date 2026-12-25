@@ -7,6 +7,27 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/title-projects.svg" width="100%" alt="Projects: things I built, pick a card to open the code"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SanjayK075/OnCallAI"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/project-oncall.svg" width="49%" alt="OnCallAI: an AI agent that finds why a Kubernetes service failed and proposes a fix for a human to approve. 83% of root causes right across 18 injected failures with a local 4B model."/></a>
+  <a href="https://github.com/SanjayK075/order-to-cash-platform"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/project-o2c.svg" width="49%" alt="Order-to-Cash Platform: wholesale orders, credit, stock, GST invoices and payments in one Spring Boot backend. 0 units oversold with 100 buyers racing for 50."/></a>
+  <a href="https://github.com/SanjayK075/Aura-Multimodal-AI-Assistant-Voice-gesture-and-Text-"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/project-aura.svg" width="49%" alt="Aura AI Assistant: controlled by voice, hand gestures or text. Live demo available."/></a>
+  <a href="https://github.com/SanjayK075/TICKETLY--Ticket-Booking-System"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/project-ticketly.svg" width="49%" alt="Ticketly: movie and concert booking with a live seat map, seat holds, a waitlist and QR tickets. Live demo available."/></a>
+  <a href="https://github.com/SanjayK075/AI-Powered-Customer-Support-Automation-System"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/project-support.svg" width="49%" alt="AI Customer Support: a supervisor agent routes each question to one of four specialists. 75% of account, order and billing queries auto-resolved in testing."/></a>
+  <a href="https://github.com/SanjayK075/Yubi-Challenge-23BCT0064"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/project-market.svg" width="49%" alt="Market-Making Agent: a trading bot that quotes both sides while avoiding better-informed traders. 42 tests guard its safety rules."/></a>
+</p>
+
+<p align="center">
+  <b>Try them live:</b> &nbsp;<a href="https://aura-multimodal-ai-assistant-voice.vercel.app/">Aura</a> &nbsp;•&nbsp; <a href="https://sanjay-s-ticket-booking-system.vercel.app/">Ticketly</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SanjayK075?tab=repositories"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/btn-repos.svg" height="72" alt="See all my repositories"/></a>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/stack.svg" width="100%" alt="Tech stack. Languages: Python, Java, TypeScript, JavaScript, C++, C, SQL. Web and data: React, Vite, Three.js, FastAPI, REST and SSE, PostgreSQL, Redis, Supabase. AI and ML: PyTorch, scikit-learn, TensorFlow Lite, LangChain, LangGraph, RAG, Ollama, Gemini API, Groq API, MCP. Cloud, DevOps and IoT: Docker, AWS, GitHub Actions, Linux, Vercel, Render, Neon, ESP32, MQTT, Arduino."/>
 </p>
 
@@ -15,12 +36,12 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SanjayK075&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0A0F24&title_color=00E5FF&icon_color=FF2E97&text_color=E6F7FF&ring_color=8B5CF6" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanjayK075&layout=compact&langs_count=8&hide_border=true&bg_color=0A0F24&title_color=00E5FF&text_color=E6F7FF" alt="Top languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SanjayK075&show_icons=true&hide_border=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=4CC3FF&icon_color=4CC3FF&text_color=E6EDF3&ring_color=4CC3FF" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanjayK075&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=4CC3FF&text_color=E6EDF3" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SanjayK075&hide_border=true&background=0A0F24&ring=8B5CF6&fire=FF2E97&currStreakLabel=00E5FF&sideLabels=00E5FF&currStreakNum=E6F7FF&sideNums=E6F7FF&dates=7F93BF&stroke=8B5CF655" alt="Contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=SanjayK075&hide_border=true&background=0D1117&ring=4CC3FF&fire=4CC3FF&currStreakLabel=4CC3FF&sideLabels=4CC3FF&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8FA5B7&stroke=4CC3FF33" alt="Contribution streak"/>
 </p>
 
 <p align="center">
@@ -48,11 +69,11 @@
 </p>
 
 <p align="center">
-  <a href="mailto:sanjayk17905@gmail.com"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/btn-email.svg" height="58" alt="Email me"/></a>
+  <a href="mailto:sanjayk17905@gmail.com"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/btn-email.svg" height="72" alt="Email me"/></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/sanjay-k17905"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/btn-linkedin.svg" height="58" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/sanjay-k17905"><img src="https://raw.githubusercontent.com/SanjayK075/SanjayK075/main/btn-linkedin.svg" height="72" alt="LinkedIn"/></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SanjayK075&label=profile%20views&color=8b5cf6&style=flat-square" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=SanjayK075&label=profile%20views&color=2f9fe0&style=flat-square" alt="Profile views"/>
 </p>
