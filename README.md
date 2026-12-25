@@ -36,12 +36,12 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SanjayK075&show_icons=true&hide_border=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=4CC3FF&icon_color=4CC3FF&text_color=E6EDF3&ring_color=4CC3FF" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanjayK075&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=4CC3FF&text_color=E6EDF3" alt="Top languages"/>
+  <img width="59.6%" src="https://github-readme-stats.vercel.app/api?username=SanjayK075&show_icons=true&hide_border=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=4CC3FF&icon_color=4CC3FF&text_color=E6EDF3&ring_color=4CC3FF" alt="GitHub stats"/>
+  <img width="39.4%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanjayK075&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=4CC3FF&text_color=E6EDF3" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SanjayK075&hide_border=true&background=0D1117&ring=4CC3FF&fire=4CC3FF&currStreakLabel=4CC3FF&sideLabels=4CC3FF&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8FA5B7&stroke=4CC3FF33" alt="Contribution streak"/>
+  <img width="100%" src="https://streak-stats.demolab.com?user=SanjayK075&card_width=850&hide_border=true&background=0D1117&ring=4CC3FF&fire=4CC3FF&currStreakLabel=4CC3FF&sideLabels=4CC3FF&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8FA5B7&stroke=4CC3FF33" alt="Contribution streak"/>
 </p>
 
 <p align="center">
